@@ -1,6 +1,30 @@
 Welcome to the linux-config wiki!
 
-This repo contains a description of the Linux environment I've set up and various configurations and tools I am using on my machine. This is mainly for my future reference, but if it it comes in handy to anyone else, feel free to use it or add more to it!
+This repo contains a description of the Linux environment I've set up and various configurations and tools I am using on my machine. This is mainly for my future reference, but if it comes in handy to anyone else, feel free to use it or fork it and add more to it!
+
+Note that I am currently using Ubuntu 20.04. I started with Ubuntu 16.04. Although I've used other linux distros like CentOS, Manjaro, RHEL, Arch (I've used Arch btw) and Kali, I keep coming back to Ubuntu because of the nice community support and it's ubiquity in general. Also, I know that KDE Plasma is faster and looks cooler than GNOME, Xfce is (ugly af but) faster than GNOME, I really love the out-of-my-way approach that GNOME gives me, particularly the interface given by Ubuntu. It might be a memory hog but it's nothing compared to Google Chrome lol.
+
+# GNOME
+
+GNOME Tweaks (`sudo apt install gnome-tweaks`) is a must have program for every GNOME user; it should really be included in all distros by default.
+
+Use these themes in GNOME Tweaks:
+
+| Category     |  Theme                                                                  |
+| ------------ | ----------------------------------------------------------------------- |
+| Applications | [WhiteSur](https://www.gnome-look.org/p/1403328)                        |
+| Cursor       | [Mac OS Big Sur](https://www.gnome-look.org/p/1408466/)                 |
+| Icons        | [Papirus](https://github.com/PapirusDevelopmentTeam/papirus-icon-theme) |
+
+# Terminal
+
+I use the `gnome-terminal` for all work with `zsh` as my default shell. I use the [Dracula Profile](https://draculatheme.com/gnome-terminal) for the terminal as it looks amazing.
+
+I use oh-my-zsh with the Powerlevel10K theme to take it to a whole new level. I should add that there is a performance penalty to using Powerlevel10K, especially with too many plugins and display info, but it has never been a major issue and its really worth it.
+
+I use a [NerdFont patched](https://github.com/ryanoasis/nerd-fonts/releases) MesloLGF NF in order to make full use of the Powerlevel10K features. In general, its good advice to use the NerdFonts, they are amazing and fix almost all icon display issues I've ever faced. Use the GNOME Font Manager (`sudo apt install font-manager`) to keep track of all your fonts. 
+
+I use [lsd](https://github.com/Peltoche/lsd) as a replacement for the `ls` command. It is ama
 
 # Vim
 
