@@ -17,6 +17,6 @@ I use `vim-airline` to get a really funky status-bar. Its more lightweight than 
 `vim-plug` is my preferred plugin manager. It's parallel installation feature makes it really fast and it feels more lightweight than Vundle. Usage is pretty much the same for both.
 
 
-I use (NERD Commenter)[https://github.com/preservim/nerdcommenter] for commenting and (Auto Pairs)[https://github.com/jiangmiao/auto-pairs] for auto-closing brackets and quotes. Both are quite straight forward and lightweight.
+I use [NERD Commenter](https://github.com/preservim/nerdcommenter) for commenting and [Auto Pairs](https://github.com/jiangmiao/auto-pairs) for auto-closing brackets and quotes. Both are quite straight forward and lightweight.
 
 I use `plasticboy/vim-markdown` to get better syntax highlighting for markdown files
