@@ -8,13 +8,23 @@ Note that I am currently using Ubuntu 20.04. I started with Ubuntu 16.04. Althou
 
 GNOME Tweaks (`sudo apt install gnome-tweaks`) is a must have program for every GNOME user; it should really be included in all distros by default.
 
-Use these themes in GNOME Tweaks:
+## Themes
 
-| Category     |  Theme                                                                  |
-| ------------ | ----------------------------------------------------------------------- |
-| Applications | [WhiteSur](https://www.gnome-look.org/p/1403328)                        |
-| Cursor       | [Mac OS Big Sur](https://www.gnome-look.org/p/1408466/)                 |
-| Icons        | [Papirus](https://github.com/PapirusDevelopmentTeam/papirus-icon-theme) |
+| Category      |  Theme                                                                    |
+| ------------- | ------------------------------------------------------------------------- |
+| Applications  | [WhiteSur](https://www.gnome-look.org/p/1403328)                          |
+| Cursor        | [Mac OS Big Sur](https://www.gnome-look.org/p/1408466/)                   |
+| Shell         | Default                                                                   |
+| Icons         | [Papirus](https://github.com/PapirusDevelopmentTeam/papirus-icon-theme)   |
+
+## Fonts
+
+| Category              |  Theme                                                                    |
+| --------------------- | ------------------------------------------------------------------------- |
+| Interface             | [Fira Sans Book](https://www.cufonfonts.com/font/fira-sans-book)          |
+| Document              | [Roboto Slab](https://fonts.google.com/specimen/Roboto+Slab)              |
+| Monospace             | [FiraCode NF](https://www.nerdfonts.com/font-downloads)                   |
+| Legacy Window Titles  | [Fira Sans SemiBold](https://fonts.google.com/specimen/Fira+Sans)         |
 
 # Terminal
 
@@ -24,7 +34,7 @@ I use oh-my-zsh with the Powerlevel10K theme to take it to a whole new level. I 
 
 I use a [NerdFont patched](https://github.com/ryanoasis/nerd-fonts/releases) MesloLGF NF in order to make full use of the Powerlevel10K features. In general, its good advice to use the NerdFonts, they are amazing and fix almost all icon display issues I've ever faced. Use the GNOME Font Manager (`sudo apt install font-manager`) to keep track of all your fonts. 
 
-I use [lsd](https://github.com/Peltoche/lsd) as a replacement for the `ls` command. It is ama
+I use [lsd](https://github.com/Peltoche/lsd) as a replacement for the `ls` command. It is an amazing drop-in replacement for `ls` and the color-coding is simply amazing. Moreover, `lsd` is written in Rust so it's really fast and snappy
 
 # Vim
 
